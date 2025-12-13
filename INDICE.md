@@ -101,6 +101,7 @@
 - [Art. 78. · Regime fiscale del Social Lending](art-078.md)
 - [Titolo X REGIME FISCALE DEGLI ENTI DEL TERZO SETTORE Capo I Disposizioni generali](altro/chp_XX.md)
 - [Art. 79. · Disposizioni in materia di imposte sui redditi](art-079.md)
+- [Art. 79-bis.](art-079-bis.md)
 - [Art. 80. · Regime forfetario degli enti del Terzo settore non commerciali](art-080.md)
 - [Art. 81. · Social Bonus](art-081.md)
 - [Art. 82. · Disposizioni in materia di imposte indirette e tributi locali](art-082.md)
