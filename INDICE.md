@@ -105,6 +105,7 @@
 - [Art. 80. · Regime forfetario degli enti del Terzo settore non commerciali](art-080.md)
 - [Art. 81. · Social Bonus](art-081.md)
 - [Art. 82. · Disposizioni in materia di imposte indirette e tributi locali](art-082.md)
+- [Art. 82-bis. · (Disposizioni in materia di IRAP).](art-082-bis.md)
 - [Art. 83. · Detrazioni e deduzioni per erogazioni liberali](art-083.md)
 - [Capo II Disposizioni sulle organizzazioni di volontariato e sulle associazioni di promozione sociale](altro/chp_XXI.md)
 - [Art. 84. · Regime fiscale delle organizzazioni di volontariato e degli enti filantropici](art-084.md)
